@@ -4,6 +4,8 @@
 import json
 import sys
 
+import utils.transport
+import utils.session
 COLS = 100
 ROWS = 35
 
